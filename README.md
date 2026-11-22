@@ -10,6 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzBBNjZDMiIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3MCAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczMHYyMC41NEMwIDIzLjIzLjc5IDI0IDEuNzcgMjRoMjAuNDVjLjk4IDAgMS43OC0uNzcgMS43OC0xLjczVjEuNzNDMjQgLjc3IDIzLjIgMCAyMi4yMiAweiIvPjwvc3ZnPg%3D%3D)](https://linkedin.com/in/ashikur-rahman-likhon)
 [![Gmail](https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:mdarlikhon317@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-161B22?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/Likhon317/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-161B22?style=for-the-badge&logo=codeforces&logoColor=1F8ACB)](https://codeforces.com/profile/likhon317)
 [![Location](https://img.shields.io/badge/Dhaka%2C%20Bangladesh-161B22?style=for-the-badge&logo=googlemaps&logoColor=4285F4)](#)
 
 </div>
@@ -25,7 +26,7 @@ I'm a Computer Science & Engineering graduate and backend developer specializing
 * 🏢 **Currently at:** Raptor Tech Company — Software Engineer
 * ⚡ Focus: Django · Django ORM · DRF · PostgreSQL · Celery · Docker
 * 📚 **Currently learning:** React · Next.js · Tailwind CSS · shadcn/ui · FastAPI
-* 🧠 **Active competitive programmer** on [LeetCode](https://leetcode.com/u/Likhon317/)
+* 🧠 **Active competitive programmer** on [LeetCode](https://leetcode.com/u/Likhon317/) and [Codeforces](https://codeforces.com/profile/likhon317)
 
 <br>
 
@@ -230,6 +231,6 @@ Versioned REST APIs (v1/v2) for course and student management, with a normalised
 
 <div align="center">
 
-**Let's connect** — [Portfolio](https://portfolio-nine-sigma-50.vercel.app/) · [LinkedIn](https://linkedin.com/in/ashikur-rahman-likhon) · [Email](mailto:mdarlikhon317@gmail.com)
+**Let's connect** — [Portfolio](https://portfolio-nine-sigma-50.vercel.app/) · [LinkedIn](https://linkedin.com/in/ashikur-rahman-likhon) · [Codeforces](https://codeforces.com/profile/likhon317) · [Email](mailto:mdarlikhon317@gmail.com)
 
 </div>
