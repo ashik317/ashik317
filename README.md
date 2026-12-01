@@ -154,6 +154,7 @@ Versioned REST APIs (v1/v2) for course and student management, with a normalised
 <br>
 ![React](https://img.shields.io/badge/-React-161B22?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/-Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
+![Vite](https://img.shields.io/badge/-Vite-161B22?style=flat-square&logo=vite&logoColor=646CFF)
 ![Bootstrap](https://img.shields.io/badge/-Bootstrap-161B22?style=flat-square&logo=bootstrap&logoColor=7952B3)
 ![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
 ![shadcn/ui](https://img.shields.io/badge/-shadcn%2Fui-161B22?style=flat-square&logo=shadcnui&logoColor=FFFFFF)
