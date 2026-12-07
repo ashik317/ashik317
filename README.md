@@ -127,22 +127,65 @@ Versioned REST APIs (v1/v2) for course and student management, with a normalised
 
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cdjango%2Cfastapi%2Cpostgres%2Credis%2Cdocker%2Crabbitmq%2Creact%2Cnextjs%2Ctailwind%2Cgit%2Clinux&perline=12&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cdjango%2Cfastapi%2Cpostgres%2Credis%2Cdocker%2Crabbitmq%2Creact%2Cnextjs%2Ctailwind%2Cgit%2Clinux&perline=12&theme=light" /><img src="https://skillicons.dev/icons?i=python%2Cdjango%2Cfastapi%2Cpostgres%2Credis%2Cdocker%2Crabbitmq%2Creact%2Cnextjs%2Ctailwind%2Cgit%2Clinux&perline=12&theme=light" alt="tech icons" /></picture>
+**Languages**
+<br><br>
+<img src="https://skillicons.dev/icons?theme=dark&perline=10&i=python,java,js,c,html,css" />
+
+<br><br>
+
+**Backend**
+<br><br>
+<img src="https://skillicons.dev/icons?theme=dark&perline=10&i=django,fastapi" />
+<br>
+<sub>Django REST Framework · Django ORM</sub>
+
+<br><br>
+
+**Frontend**
+<br><br>
+<img src="https://skillicons.dev/icons?theme=dark&perline=10&i=react,nextjs,vite,bootstrap,tailwind" />
+<br>
+<sub>shadcn/ui · daisyUI</sub>
+
+<br><br>
+
+**Databases**
+<br><br>
+<img src="https://skillicons.dev/icons?theme=dark&perline=10&i=postgres,mysql,sqlite" />
+<br>
+<sub>SQLAlchemy</sub>
+
+<br><br>
+
+**Tools & Infra**
+<br><br>
+<img src="https://skillicons.dev/icons?theme=dark&perline=10&i=docker,redis,rabbitmq,git" />
+<br>
+<sub>Celery</sub>
+
+<br><br>
+
+**Data & ML**
+<br><br>
+<img src="https://skillicons.dev/icons?theme=dark&perline=10&i=sklearn" />
+<br>
+<sub>Pandas · NumPy · Matplotlib</sub>
+
+<br><br>
+
+**Integrations**
+<br>
+<sub>Stripe · GoCardless · Affonso Referrals · Google Maps API</sub>
+
+<br><br>
+
+**Operating Systems**
+<br><br>
+<img src="https://skillicons.dev/icons?theme=dark&perline=10&i=linux,ubuntu,kali,apple,windows" />
+<br>
+<sub>Zorin OS</sub>
 
 </div>
-
-<br>
-
-| Category | Technologies |
-|:--|:--|
-| **Languages** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css&logoColor=white) |
-| **Backend** | ![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white) ![DRF](https://img.shields.io/badge/-DRF-A30000?style=flat-square&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![shadcn/ui](https://img.shields.io/badge/-shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white) ![daisyUI](https://img.shields.io/badge/-daisyUI-5A0EF8?style=flat-square&logo=daisyui&logoColor=white) |
-| **Databases & ORMs** | ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![Django ORM](https://img.shields.io/badge/-Django%20ORM-092E20?style=flat-square&logo=django&logoColor=white) ![SQLAlchemy](https://img.shields.io/badge/-SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) |
-| **Data & ML** | ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557C?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) |
-| **Tools & Infra** | ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Celery](https://img.shields.io/badge/-Celery-37814A?style=flat-square&logo=celery&logoColor=white) ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) |
-| **Integrations** | ![Stripe](https://img.shields.io/badge/-Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white) ![GoCardless](https://img.shields.io/badge/-GoCardless-1C1B18?style=flat-square) ![Affonso](https://img.shields.io/badge/-Affonso%20Referrals-2F81F7?style=flat-square) ![Google Maps](https://img.shields.io/badge/-Google%20Maps%20API-4285F4?style=flat-square&logo=googlemaps&logoColor=white) |
-| **Operating Systems** | ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Ubuntu](https://img.shields.io/badge/-Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white) ![Kali Linux](https://img.shields.io/badge/-Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white) ![Zorin OS](https://img.shields.io/badge/-Zorin%20OS-15A6F0?style=flat-square&logo=zorin&logoColor=white) ![macOS](https://img.shields.io/badge/-macOS-000000?style=flat-square&logo=apple&logoColor=white) ![Windows](https://img.shields.io/badge/-Windows-0078D6?style=flat-square) |
 
 ## 🏆 Achievements
 
