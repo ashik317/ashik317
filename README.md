@@ -222,26 +222,28 @@ Versioned REST APIs (v1/v2) for course and student management, with a normalised
 
 <table>
 <tr>
-<td align="center" width="200">
+<td align="center" valign="top" width="200">
   <a href="https://leetcode.com/u/Likhon317/">
-    <img src="./50%20(1).gif" alt="LeetCode 50 Days Badge 2026" width="120"/>
+    <img src="./50%20(1).gif" alt="LeetCode 50 Days Badge 2026" width="120" height="120"/>
   </a>
   <br>
   <sub><b>LeetCode 50 Days Badge</b><br>50+ days of problem solving in 2026</sub>
 </td>
-<td align="center" width="200">
+<td align="center" valign="top" width="200">
   <a href="https://leetcode.com/u/Likhon317/">
-    <img src="./100.gif" alt="LeetCode 100 Days Badge 2026" width="120"/>
+    <img src="./100.gif" alt="LeetCode 100 Days Badge 2026" width="120" height="120"/>
   </a>
   <br>
   <sub><b>LeetCode 100 Days Badge</b><br>100+ days of problem solving in 2026</sub>
 </td>
-<td align="center" width="200">
-  <h1>🥈</h1>
+<td align="center" valign="top" width="200">
+  <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f948.svg" alt="Silver medal" width="120" height="120"/>
+  <br>
   <sub><b>1st Runner-up · Software Engineering</b><br>CSE Project Show (2022)</sub>
 </td>
-<td align="center" width="200">
-  <h1>🥈</h1>
+<td align="center" valign="top" width="200">
+  <img src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f948.svg" alt="Silver medal" width="120" height="120"/>
+  <br>
   <sub><b>1st Runner-up · Cloud Computing</b><br>CSE Project Show (2023)</sub>
 </td>
 </tr>
