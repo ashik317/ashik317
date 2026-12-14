@@ -20,7 +20,7 @@
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38BDF8%2C50:2563EB%2C100:1E3A8A&height=3" alt="divider" width="100%">
 
 ## 👨‍💻 About Me
 
