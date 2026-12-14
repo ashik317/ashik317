@@ -123,6 +123,94 @@ Versioned REST APIs (v1/v2) for course and student management, with a normalised
 </tr>
 </table>
 
+## 🏗️ System Design
+
+How I structure the production backends behind **QOP CRM** and **Landkeeper**:
+
+```mermaid
+flowchart LR
+    subgraph Clients
+        U1["Tenant A<br/>a.app.com"]
+        U2["Tenant B<br/>b.app.com"]
+    end
+
+    subgraph API["Django + DRF API (Docker)"]
+        MW["Tenant Resolver<br/>(subdomain → org)"]
+        AUTH["Auth<br/>JWT · Google OAuth"]
+        RBAC["RBAC<br/>roles & permissions"]
+        SVC["Domain Services<br/>CRM · Properties · Billing"]
+        WH["Webhook Handlers<br/>Stripe · GoCardless · Affonso"]
+        RT["Real-time<br/>notifications & chat"]
+    end
+
+    subgraph Async["Background Processing"]
+        Q[("Redis<br/>broker / cache")]
+        W["Celery Workers<br/>+ Beat scheduler"]
+    end
+
+    DB[("PostgreSQL<br/>tenant-scoped data")]
+
+    subgraph External["Third-party Services"]
+        PAY["Stripe / GoCardless"]
+        MAIL["SendGrid"]
+        MAPS["Google Maps API"]
+        REF["Affonso Referrals"]
+    end
+
+    U1 & U2 -->|HTTPS| MW --> AUTH --> RBAC --> SVC
+    SVC <--> DB
+    SVC -->|enqueue jobs| Q --> W
+    W --> DB
+    W --> MAIL
+    SVC --> MAPS
+    SVC --> PAY
+    PAY -->|events| WH
+    REF -->|events| WH
+    WH --> Q
+    SVC --> RT --> U1 & U2
+```
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🏢 Multi-tenancy**
+- Tenant resolved from the subdomain on every request
+- Parent → child organisation hierarchy
+- All queries scoped to the tenant to keep data isolated
+
+**🔐 Security & Access**
+- Stateless JWT auth plus Google OAuth sign-in
+- Role-based access control (e.g. landlord, adviser, accountant)
+- Object-level permission checks in DRF
+
+**⚡ Performance**
+- PostgreSQL indexing and query tuning
+- `select_related` / `prefetch_related` to avoid N+1 queries
+- Redis caching for hot reads
+
+</td>
+<td width="50%" valign="top">
+
+**⏱️ Async & Scheduling**
+- Slow work (emails, reports, syncs) offloaded to Celery
+- Periodic jobs via Celery Beat (reminders, compliance checks)
+- Retries with backoff for flaky external calls
+
+**💳 Payments & Webhooks**
+- Stripe and GoCardless subscription flows
+- Webhooks verified, then processed asynchronously
+- Idempotent handlers so repeated events are safe
+
+**🚢 Delivery**
+- Dockerised services for consistent environments
+- Versioned, documented REST APIs (OpenAPI docs)
+- Separate staging and production deployments
+
+</td>
+</tr>
+</table>
+
 ## 🛠️ Tech Stack
 
 <table>
