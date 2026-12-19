@@ -353,10 +353,6 @@ flowchart LR
 
 <div align="center">
 
-### 🤝 Let's Connect
-
-[Portfolio](https://portfolio-nine-sigma-50.vercel.app/) · [LinkedIn](https://linkedin.com/in/ashikur-rahman-likhon) · [Codeforces](https://codeforces.com/profile/likhon317) · [Email](mailto:mdarlikhon317@gmail.com)
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7%2C50:1F3B73%2C100:0D1117&height=120&section=footer" /><source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8%2C50:2563EB%2C100:1E3A8A&height=120&section=footer" /><img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8%2C50:2563EB%2C100:1E3A8A&height=120&section=footer" alt="footer" width="100%"/></picture>
 
 </div>
